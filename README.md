@@ -47,7 +47,7 @@ curl -i -X PATCH http://localhost:8000/contact/1 \
   -d '{"email":"test@example.com","object":"Nouvelle demande","content":"Je souhaite modifier mon premier message."}'
 ```
 
-Les trois champs sont obligatoires pour POST et PATCH. PATCH modifie dateOfUpdate, sans changer dateOfCreation. Les deux dates sont enregistrées en TIMESTAMP et renvoyées au format ISO 8601.
+Les trois champs sont obligatoires pour POST et PATCH. PATCH modifie dateOfUpdate, sans changer dateOfCreation. Les deux dates sont enregistrées en TIMESTAMP et retournées dans la réponse JSON.
 
 ## Structure
 
@@ -56,7 +56,7 @@ Les trois champs sont obligatoires pour POST et PATCH. PATCH modifie dateOfUpdat
 - `app/migrations/` : création de la table MySQL.
 - `Dockerfile` et `docker-compose.yml` : environnement PHP et MySQL.
 
-Le serveur PHP de développement et les identifiants locaux sont destinés uniquement au TP. La limitation couvre les envois successifs, sans verrou pour garantir les accès simultanés. Les erreurs imprévues du framework ne sont pas personnalisées.
+Le serveur PHP de développement et les identifiants locaux sont destinés uniquement au TP. Le rate limit a été testé avec des requêtes successives, mais pas simultanées. Les erreurs imprévues du framework ne sont pas personnalisées.
 
 ## GitHub
 
