@@ -58,15 +58,3 @@ Les trois champs sont obligatoires pour POST et PATCH. PATCH modifie dateOfUpdat
 
 Le serveur PHP de développement et les identifiants locaux sont destinés uniquement au TP. Le rate limit a été testé avec des requêtes successives, mais pas simultanées. Les erreurs imprévues du framework ne sont pas personnalisées.
 
-## GitHub
-
-Créer un repository vide sur GitHub puis exécuter :
-
-```bash
-git init
-git add .
-git commit -m "TP API contacts Symfony"
-git branch -M main
-git remote add origin https://github.com/VOTRE_COMPTE/tp-api-contact-classique.git
-git push -u origin main
-```
